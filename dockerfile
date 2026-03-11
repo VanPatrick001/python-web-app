@@ -2,7 +2,7 @@ From ubuntu
 
 workdir /app
 
-copy requirement.txt
+copy requirement.txt /app/
 
 copy . /app/
 
